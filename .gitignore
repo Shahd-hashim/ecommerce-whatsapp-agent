@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+
+.env.*
+
+codemz-whatsapp
+ecommerce.db
+*.db
